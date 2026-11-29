@@ -1,0 +1,1 @@
+{"a":"DS2","b":"L2","games":1024,"aWins":937,"bWins":87,"draws":0,"seats":{"A":{"games":512,"aWins":467,"bWins":45,"draws":0},"B":{"games":512,"aWins":470,"bWins":42,"draws":0}},"remote":true,"refereeExecuted":1024,"rawBatches":["DS2__L2__A.json","DS2__L2__B.json"],"batchReportedElapsedMs":114965,"completed":"2026-11-29T04:02:02+08:00","budgetExceeds":0}

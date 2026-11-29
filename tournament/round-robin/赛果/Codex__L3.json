@@ -1,0 +1,1 @@
+{"a":"Codex","b":"L3","games":1024,"aWins":1007,"bWins":17,"draws":0,"seats":{"A":{"games":512,"aWins":506,"bWins":6,"draws":0},"B":{"games":512,"aWins":501,"bWins":11,"draws":0}},"remote":true,"refereeExecuted":1024,"rawBatches":["Codex__L3__A.json","Codex__L3__B.json"],"batchReportedElapsedMs":86011,"completed":"2026-11-29T03:54:22+08:00","budgetExceeds":0}

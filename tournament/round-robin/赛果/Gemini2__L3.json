@@ -1,0 +1,1 @@
+{"a":"Gemini2","b":"L3","games":1024,"aWins":1012,"bWins":12,"draws":0,"seats":{"A":{"games":512,"aWins":505,"bWins":7,"draws":0},"B":{"games":512,"aWins":507,"bWins":5,"draws":0}},"remote":true,"refereeExecuted":1024,"rawBatches":["Gemini2__L3__A.json","Gemini2__L3__B.json"],"batchReportedElapsedMs":177596,"completed":"2026-11-29T03:59:23+08:00","budgetExceeds":0}

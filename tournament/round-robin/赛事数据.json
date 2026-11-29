@@ -1,0 +1,2651 @@
+{
+  "completed": "2026-11-29T04:08:46+08:00",
+  "verified": "2026-11-29T04:09:23+08:00",
+  "start": "2026-11-29T03:50:47+08:00",
+  "elapsedSeconds": 1079,
+  "series": 91,
+  "scored": 93184,
+  "playerOnlyPairs": 28,
+  "coachPairs": 63,
+  "coachScored": 64512,
+  "coachExecuted": 56576,
+  "release": "78163c4055680a1b9886c48ff9a3b2410cfe6a798774de312d1a4fb7b4e66deb",
+  "hashes": {
+    "Codex": "8d88abf3d7f25e2843d52b53916f8151d8f02e2013b8d7470a8917088bdcbe5f",
+    "Claude": "dcc8619c951fff882832e99de071822a6c191e79c5435210b75235c3f65ef16f",
+    "DS": "da3ff266c75acb078b87530c52e6c3a05487bf28558d0c7482c29db061f73ced",
+    "Gemini": "e27a6f64286ce1b9a7d43211b6cfad2d9cbd9385fdde5f1fdf0741869f32eb9b",
+    "Qoder": "c96776e6986834a70b1c3a7ca6ade2da15aa8fcf153cfd72be1ea00484f4f9f0",
+    "DS2": "6d36fe5875382b53c638832bf6daaa9db539aaf1d4f006122b8b68667f15fcdd",
+    "Gemini2": "4088ab0e4b0a507f3a4b05e5d1bf80b3f371dfa0e4d6fd37f97e47cbaa67f3a1",
+    "Qoder2": "4d4ef168e20af2da9b6131c17149e136428b975916316e545216f23f51e7fe98"
+  },
+  "standings": [
+    {
+      "rank": 1,
+      "name": "L5",
+      "group": "coach",
+      "games": 13312,
+      "wins": 12406,
+      "losses": 778,
+      "draws": 128,
+      "seriesWins": 13,
+      "seriesLosses": 0,
+      "seriesDraws": 0
+    },
+    {
+      "rank": 2,
+      "name": "Codex",
+      "group": "script",
+      "games": 13312,
+      "wins": 11240,
+      "losses": 2072,
+      "draws": 0,
+      "seriesWins": 12,
+      "seriesLosses": 1,
+      "seriesDraws": 0
+    },
+    {
+      "rank": 3,
+      "name": "Gemini",
+      "group": "script",
+      "games": 13312,
+      "wins": 10094,
+      "losses": 3218,
+      "draws": 0,
+      "seriesWins": 11,
+      "seriesLosses": 2,
+      "seriesDraws": 0
+    },
+    {
+      "rank": 4,
+      "name": "Gemini2",
+      "group": "script",
+      "games": 13312,
+      "wins": 10270,
+      "losses": 3042,
+      "draws": 0,
+      "seriesWins": 10,
+      "seriesLosses": 3,
+      "seriesDraws": 0
+    },
+    {
+      "rank": 5,
+      "name": "Claude",
+      "group": "script",
+      "games": 13312,
+      "wins": 7392,
+      "losses": 5920,
+      "draws": 0,
+      "seriesWins": 9,
+      "seriesLosses": 4,
+      "seriesDraws": 0
+    },
+    {
+      "rank": 6,
+      "name": "DS2",
+      "group": "script",
+      "games": 13312,
+      "wins": 7199,
+      "losses": 4961,
+      "draws": 1152,
+      "seriesWins": 7,
+      "seriesLosses": 5,
+      "seriesDraws": 1
+    },
+    {
+      "rank": 7,
+      "name": "DS",
+      "group": "script",
+      "games": 13312,
+      "wins": 6915,
+      "losses": 5373,
+      "draws": 1024,
+      "seriesWins": 7,
+      "seriesLosses": 5,
+      "seriesDraws": 1
+    },
+    {
+      "rank": 8,
+      "name": "Qoder2",
+      "group": "script",
+      "games": 13312,
+      "wins": 6887,
+      "losses": 6425,
+      "draws": 0,
+      "seriesWins": 6,
+      "seriesLosses": 7,
+      "seriesDraws": 0
+    },
+    {
+      "rank": 9,
+      "name": "L4",
+      "group": "coach",
+      "games": 13312,
+      "wins": 6203,
+      "losses": 7109,
+      "draws": 0,
+      "seriesWins": 5,
+      "seriesLosses": 8,
+      "seriesDraws": 0
+    },
+    {
+      "rank": 10,
+      "name": "Qoder",
+      "group": "script",
+      "games": 13312,
+      "wins": 6257,
+      "losses": 7055,
+      "draws": 0,
+      "seriesWins": 4,
+      "seriesLosses": 9,
+      "seriesDraws": 0
+    },
+    {
+      "rank": 11,
+      "name": "L3",
+      "group": "coach",
+      "games": 13312,
+      "wins": 3724,
+      "losses": 9588,
+      "draws": 0,
+      "seriesWins": 3,
+      "seriesLosses": 10,
+      "seriesDraws": 0
+    },
+    {
+      "rank": 12,
+      "name": "L2",
+      "group": "coach",
+      "games": 13312,
+      "wins": 2191,
+      "losses": 11121,
+      "draws": 0,
+      "seriesWins": 2,
+      "seriesLosses": 11,
+      "seriesDraws": 0
+    },
+    {
+      "rank": 13,
+      "name": "L1",
+      "group": "coach",
+      "games": 13312,
+      "wins": 1254,
+      "losses": 12058,
+      "draws": 0,
+      "seriesWins": 1,
+      "seriesLosses": 12,
+      "seriesDraws": 0
+    },
+    {
+      "rank": 14,
+      "name": "T0",
+      "group": "coach",
+      "games": 13312,
+      "wins": 0,
+      "losses": 13312,
+      "draws": 0,
+      "seriesWins": 0,
+      "seriesLosses": 13,
+      "seriesDraws": 0
+    }
+  ],
+  "results": [
+    {
+      "a": "Codex",
+      "b": "Claude",
+      "games": 1024,
+      "aWins": 960,
+      "bWins": 64,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 480,
+          "bWins": 32,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 480,
+          "bWins": 32,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "completed": "2026-11-29T03:46:10+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Codex",
+      "b": "DS",
+      "games": 1024,
+      "aWins": 864,
+      "bWins": 160,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 448,
+          "bWins": 64,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 416,
+          "bWins": 96,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 25381,
+      "completed": "2026-11-29T03:52:37+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Codex",
+      "b": "Gemini",
+      "games": 1024,
+      "aWins": 672,
+      "bWins": 352,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 352,
+          "bWins": 160,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 320,
+          "bWins": 192,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 33285,
+      "completed": "2026-11-29T03:52:46+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Codex",
+      "b": "Qoder",
+      "games": 1024,
+      "aWins": 1024,
+      "bWins": 0,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 25889,
+      "completed": "2026-11-29T03:52:54+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Codex",
+      "b": "DS2",
+      "games": 1024,
+      "aWins": 800,
+      "bWins": 224,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 416,
+          "bWins": 96,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 384,
+          "bWins": 128,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 29526,
+      "completed": "2026-11-29T03:53:02+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Codex",
+      "b": "Gemini2",
+      "games": 1024,
+      "aWins": 640,
+      "bWins": 384,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 288,
+          "bWins": 224,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 352,
+          "bWins": 160,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 39983,
+      "completed": "2026-11-29T03:53:13+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Codex",
+      "b": "Qoder2",
+      "games": 1024,
+      "aWins": 960,
+      "bWins": 64,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 480,
+          "bWins": 32,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 480,
+          "bWins": 32,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 21837,
+      "completed": "2026-11-29T03:53:20+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Codex",
+      "b": "T0",
+      "games": 1024,
+      "aWins": 1024,
+      "bWins": 0,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 35658,
+      "completed": "2026-11-29T03:52:48+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Codex",
+      "b": "L1",
+      "games": 1024,
+      "aWins": 1024,
+      "bWins": 0,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 40685,
+      "completed": "2026-11-29T03:53:09+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Codex",
+      "b": "L2",
+      "games": 1024,
+      "aWins": 1017,
+      "bWins": 7,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 507,
+          "bWins": 5,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 510,
+          "bWins": 2,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 48814,
+      "completed": "2026-11-29T03:53:33+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Codex",
+      "b": "L3",
+      "games": 1024,
+      "aWins": 1007,
+      "bWins": 17,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 506,
+          "bWins": 6,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 501,
+          "bWins": 11,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 86011,
+      "completed": "2026-11-29T03:54:22+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Codex",
+      "b": "L4",
+      "games": 1024,
+      "aWins": 864,
+      "bWins": 160,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 431,
+          "bWins": 81,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 433,
+          "bWins": 79,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 115246,
+      "completed": "2026-11-29T03:55:16+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Codex",
+      "b": "L5",
+      "games": 1024,
+      "aWins": 384,
+      "bWins": 640,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 160,
+          "bWins": 352,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 224,
+          "bWins": 288,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 32,
+      "batchReportedElapsedMs": 31437,
+      "completed": "2026-11-29T03:55:30+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Claude",
+      "b": "DS",
+      "games": 1024,
+      "aWins": 704,
+      "bWins": 320,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 352,
+          "bWins": 160,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 352,
+          "bWins": 160,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 16287,
+      "completed": "2026-11-29T03:53:25+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Claude",
+      "b": "Gemini",
+      "games": 1024,
+      "aWins": 0,
+      "bWins": 1024,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 29761,
+      "completed": "2026-11-29T03:53:33+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Claude",
+      "b": "Qoder",
+      "games": 1024,
+      "aWins": 576,
+      "bWins": 448,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 288,
+          "bWins": 224,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 288,
+          "bWins": 224,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 14083,
+      "completed": "2026-11-29T03:53:38+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Claude",
+      "b": "DS2",
+      "games": 1024,
+      "aWins": 768,
+      "bWins": 256,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 384,
+          "bWins": 128,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 384,
+          "bWins": 128,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 16627,
+      "completed": "2026-11-29T03:53:43+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Claude",
+      "b": "Gemini2",
+      "games": 1024,
+      "aWins": 0,
+      "bWins": 1024,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 29131,
+      "completed": "2026-11-29T03:53:51+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Claude",
+      "b": "Qoder2",
+      "games": 1024,
+      "aWins": 672,
+      "bWins": 352,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 288,
+          "bWins": 224,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 384,
+          "bWins": 128,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 17323,
+      "completed": "2026-11-29T03:53:57+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Claude",
+      "b": "T0",
+      "games": 1024,
+      "aWins": 1024,
+      "bWins": 0,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 51354,
+      "completed": "2026-11-29T03:55:57+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Claude",
+      "b": "L1",
+      "games": 1024,
+      "aWins": 1023,
+      "bWins": 1,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 511,
+          "bWins": 1,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 62929,
+      "completed": "2026-11-29T03:56:28+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Claude",
+      "b": "L2",
+      "games": 1024,
+      "aWins": 1023,
+      "bWins": 1,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 511,
+          "bWins": 1,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 57588,
+      "completed": "2026-11-29T03:57:00+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Claude",
+      "b": "L3",
+      "games": 1024,
+      "aWins": 920,
+      "bWins": 104,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 463,
+          "bWins": 49,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 457,
+          "bWins": 55,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 148120,
+      "completed": "2026-11-29T03:58:20+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Claude",
+      "b": "L4",
+      "games": 1024,
+      "aWins": 618,
+      "bWins": 406,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 306,
+          "bWins": 206,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 312,
+          "bWins": 200,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 175104,
+      "completed": "2026-11-29T03:59:48+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Claude",
+      "b": "L5",
+      "games": 1024,
+      "aWins": 0,
+      "bWins": 1024,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 32,
+      "batchReportedElapsedMs": 71758,
+      "completed": "2026-11-29T04:00:22+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS",
+      "b": "Gemini",
+      "games": 1024,
+      "aWins": 128,
+      "bWins": 896,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 64,
+          "bWins": 448,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 64,
+          "bWins": 448,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 29455,
+      "completed": "2026-11-29T03:54:05+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS",
+      "b": "Qoder",
+      "games": 1024,
+      "aWins": 704,
+      "bWins": 320,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 352,
+          "bWins": 160,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 352,
+          "bWins": 160,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 15932,
+      "completed": "2026-11-29T03:54:10+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS",
+      "b": "DS2",
+      "games": 1024,
+      "aWins": 0,
+      "bWins": 0,
+      "draws": 1024,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 0,
+          "draws": 512
+        },
+        "B": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 0,
+          "draws": 512
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 39085,
+      "completed": "2026-11-29T03:54:21+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS",
+      "b": "Gemini2",
+      "games": 1024,
+      "aWins": 160,
+      "bWins": 864,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 96,
+          "bWins": 416,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 64,
+          "bWins": 448,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 34028,
+      "completed": "2026-11-29T03:54:30+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS",
+      "b": "Qoder2",
+      "games": 1024,
+      "aWins": 736,
+      "bWins": 288,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 384,
+          "bWins": 128,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 352,
+          "bWins": 160,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 18337,
+      "completed": "2026-11-29T03:54:36+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS",
+      "b": "T0",
+      "games": 1024,
+      "aWins": 1024,
+      "bWins": 0,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 105573,
+      "completed": "2026-11-29T04:07:03+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS",
+      "b": "L1",
+      "games": 1024,
+      "aWins": 1021,
+      "bWins": 3,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 511,
+          "bWins": 1,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 510,
+          "bWins": 2,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 95659,
+      "completed": "2026-11-29T04:07:08+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS",
+      "b": "L2",
+      "games": 1024,
+      "aWins": 974,
+      "bWins": 50,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 488,
+          "bWins": 24,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 486,
+          "bWins": 26,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 114120,
+      "completed": "2026-11-29T04:07:08+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS",
+      "b": "L3",
+      "games": 1024,
+      "aWins": 891,
+      "bWins": 133,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 447,
+          "bWins": 65,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 444,
+          "bWins": 68,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 97188,
+      "completed": "2026-11-29T04:07:43+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS",
+      "b": "L4",
+      "games": 1024,
+      "aWins": 797,
+      "bWins": 227,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 397,
+          "bWins": 115,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 400,
+          "bWins": 112,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 96009,
+      "completed": "2026-11-29T04:04:14+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS",
+      "b": "L5",
+      "games": 1024,
+      "aWins": 0,
+      "bWins": 1024,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 32,
+      "batchReportedElapsedMs": 24530,
+      "completed": "2026-11-29T04:04:26+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Gemini",
+      "b": "Qoder",
+      "games": 1024,
+      "aWins": 768,
+      "bWins": 256,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 384,
+          "bWins": 128,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 384,
+          "bWins": 128,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 31398,
+      "completed": "2026-11-29T03:54:45+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Gemini",
+      "b": "DS2",
+      "games": 1024,
+      "aWins": 672,
+      "bWins": 352,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 352,
+          "bWins": 160,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 320,
+          "bWins": 192,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 33042,
+      "completed": "2026-11-29T03:54:54+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Gemini",
+      "b": "Gemini2",
+      "games": 1024,
+      "aWins": 544,
+      "bWins": 480,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 256,
+          "bWins": 256,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 288,
+          "bWins": 224,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 48847,
+      "completed": "2026-11-29T03:55:08+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Gemini",
+      "b": "Qoder2",
+      "games": 1024,
+      "aWins": 800,
+      "bWins": 224,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 352,
+          "bWins": 160,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 448,
+          "bWins": 64,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 25373,
+      "completed": "2026-11-29T03:55:15+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Gemini",
+      "b": "T0",
+      "games": 1024,
+      "aWins": 1024,
+      "bWins": 0,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 70448,
+      "completed": "2026-11-29T04:05:00+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Gemini",
+      "b": "L1",
+      "games": 1024,
+      "aWins": 1024,
+      "bWins": 0,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 56915,
+      "completed": "2026-11-29T04:05:29+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Gemini",
+      "b": "L2",
+      "games": 1024,
+      "aWins": 1024,
+      "bWins": 0,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 50933,
+      "completed": "2026-11-29T04:05:56+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Gemini",
+      "b": "L3",
+      "games": 1024,
+      "aWins": 1018,
+      "bWins": 6,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 510,
+          "bWins": 2,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 508,
+          "bWins": 4,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 65393,
+      "completed": "2026-11-29T04:06:33+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Gemini",
+      "b": "L4",
+      "games": 1024,
+      "aWins": 948,
+      "bWins": 76,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 472,
+          "bWins": 40,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 476,
+          "bWins": 36,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 104628,
+      "completed": "2026-11-29T04:07:26+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Gemini",
+      "b": "L5",
+      "games": 1024,
+      "aWins": 0,
+      "bWins": 1024,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 32,
+      "batchReportedElapsedMs": 36938,
+      "completed": "2026-11-29T04:07:44+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Qoder",
+      "b": "DS2",
+      "games": 1024,
+      "aWins": 384,
+      "bWins": 640,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 192,
+          "bWins": 320,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 192,
+          "bWins": 320,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 14869,
+      "completed": "2026-11-29T03:55:20+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Qoder",
+      "b": "Gemini2",
+      "games": 1024,
+      "aWins": 96,
+      "bWins": 928,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 64,
+          "bWins": 448,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 32,
+          "bWins": 480,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 38435,
+      "completed": "2026-11-29T03:55:30+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Qoder",
+      "b": "Qoder2",
+      "games": 1024,
+      "aWins": 352,
+      "bWins": 672,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 192,
+          "bWins": 320,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 160,
+          "bWins": 352,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 24314,
+      "completed": "2026-11-29T03:55:37+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Qoder",
+      "b": "T0",
+      "games": 1024,
+      "aWins": 1024,
+      "bWins": 0,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 67726,
+      "completed": "2026-11-29T04:08:19+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Qoder",
+      "b": "L1",
+      "games": 1024,
+      "aWins": 1023,
+      "bWins": 1,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 511,
+          "bWins": 1,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 43642,
+      "completed": "2026-11-29T04:08:34+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Qoder",
+      "b": "L2",
+      "games": 1024,
+      "aWins": 1022,
+      "bWins": 2,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 510,
+          "bWins": 2,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 23350,
+      "completed": "2026-11-29T04:08:46+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Qoder",
+      "b": "L3",
+      "games": 1024,
+      "aWins": 881,
+      "bWins": 143,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 447,
+          "bWins": 65,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 434,
+          "bWins": 78,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 70989,
+      "completed": "2026-11-29T04:08:30+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Qoder",
+      "b": "L4",
+      "games": 1024,
+      "aWins": 451,
+      "bWins": 573,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 213,
+          "bWins": 299,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 238,
+          "bWins": 274,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 72991,
+      "completed": "2026-11-29T04:08:23+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Qoder",
+      "b": "L5",
+      "games": 1024,
+      "aWins": 0,
+      "bWins": 1024,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 32,
+      "batchReportedElapsedMs": 30682,
+      "completed": "2026-11-29T04:07:57+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS2",
+      "b": "Gemini2",
+      "games": 1024,
+      "aWins": 448,
+      "bWins": 576,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 224,
+          "bWins": 288,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 224,
+          "bWins": 288,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 45883,
+      "completed": "2026-11-29T03:55:50+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS2",
+      "b": "Qoder2",
+      "games": 1024,
+      "aWins": 576,
+      "bWins": 448,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 288,
+          "bWins": 224,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 288,
+          "bWins": 224,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 17336,
+      "completed": "2026-11-29T03:55:55+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS2",
+      "b": "T0",
+      "games": 1024,
+      "aWins": 1024,
+      "bWins": 0,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 106878,
+      "completed": "2026-11-29T04:03:54+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS2",
+      "b": "L1",
+      "games": 1024,
+      "aWins": 1016,
+      "bWins": 8,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 507,
+          "bWins": 5,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 509,
+          "bWins": 3,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 124019,
+      "completed": "2026-11-29T04:03:06+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS2",
+      "b": "L2",
+      "games": 1024,
+      "aWins": 937,
+      "bWins": 87,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 467,
+          "bWins": 45,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 470,
+          "bWins": 42,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 114965,
+      "completed": "2026-11-29T04:02:02+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS2",
+      "b": "L3",
+      "games": 1024,
+      "aWins": 847,
+      "bWins": 177,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 432,
+          "bWins": 80,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 415,
+          "bWins": 97,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 108311,
+      "completed": "2026-11-29T04:07:47+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS2",
+      "b": "L4",
+      "games": 1024,
+      "aWins": 687,
+      "bWins": 337,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 342,
+          "bWins": 170,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 345,
+          "bWins": 167,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 117552,
+      "completed": "2026-11-29T04:07:46+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "DS2",
+      "b": "L5",
+      "games": 1024,
+      "aWins": 192,
+      "bWins": 704,
+      "draws": 128,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 96,
+          "bWins": 352,
+          "draws": 64
+        },
+        "B": {
+          "games": 512,
+          "aWins": 96,
+          "bWins": 352,
+          "draws": 64
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 32,
+      "batchReportedElapsedMs": 67967,
+      "completed": "2026-11-29T04:07:28+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Gemini2",
+      "b": "Qoder2",
+      "games": 1024,
+      "aWins": 928,
+      "bWins": 96,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 480,
+          "bWins": 32,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 448,
+          "bWins": 64,
+          "draws": 0
+        }
+      },
+      "remote": false,
+      "refereeExecuted": null,
+      "batchReportedElapsedMs": 31296,
+      "completed": "2026-11-29T03:56:04+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Gemini2",
+      "b": "T0",
+      "games": 1024,
+      "aWins": 1024,
+      "bWins": 0,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 127384,
+      "completed": "2026-11-29T04:01:32+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Gemini2",
+      "b": "L1",
+      "games": 1024,
+      "aWins": 1024,
+      "bWins": 0,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 139119,
+      "completed": "2026-11-29T04:01:04+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Gemini2",
+      "b": "L2",
+      "games": 1024,
+      "aWins": 1023,
+      "bWins": 1,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 511,
+          "bWins": 1,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 170049,
+      "completed": "2026-11-29T04:00:00+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Gemini2",
+      "b": "L3",
+      "games": 1024,
+      "aWins": 1012,
+      "bWins": 12,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 505,
+          "bWins": 7,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 507,
+          "bWins": 5,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 177596,
+      "completed": "2026-11-29T03:59:23+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Gemini2",
+      "b": "L4",
+      "games": 1024,
+      "aWins": 907,
+      "bWins": 117,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 464,
+          "bWins": 48,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 443,
+          "bWins": 69,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 153947,
+      "completed": "2026-11-29T03:58:31+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Gemini2",
+      "b": "L5",
+      "games": 1024,
+      "aWins": 96,
+      "bWins": 928,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 64,
+          "bWins": 448,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 32,
+          "bWins": 480,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 32,
+      "batchReportedElapsedMs": 46226,
+      "completed": "2026-11-29T03:57:08+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Qoder2",
+      "b": "T0",
+      "games": 1024,
+      "aWins": 1024,
+      "bWins": 0,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 512,
+          "bWins": 0,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 73211,
+      "completed": "2026-11-29T04:04:40+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Qoder2",
+      "b": "L1",
+      "games": 1024,
+      "aWins": 1022,
+      "bWins": 2,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 511,
+          "bWins": 1,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 511,
+          "bWins": 1,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 94440,
+      "completed": "2026-11-29T04:04:15+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Qoder2",
+      "b": "L2",
+      "games": 1024,
+      "aWins": 1021,
+      "bWins": 3,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 510,
+          "bWins": 2,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 511,
+          "bWins": 1,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 104081,
+      "completed": "2026-11-29T04:03:30+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Qoder2",
+      "b": "L3",
+      "games": 1024,
+      "aWins": 972,
+      "bWins": 52,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 485,
+          "bWins": 27,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 487,
+          "bWins": 25,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 120506,
+      "completed": "2026-11-29T04:03:25+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Qoder2",
+      "b": "L4",
+      "games": 1024,
+      "aWins": 608,
+      "bWins": 416,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 302,
+          "bWins": 210,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 306,
+          "bWins": 206,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 127608,
+      "completed": "2026-11-29T04:02:35+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "Qoder2",
+      "b": "L5",
+      "games": 1024,
+      "aWins": 96,
+      "bWins": 928,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 64,
+          "bWins": 448,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 32,
+          "bWins": 480,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 32,
+      "batchReportedElapsedMs": 46579,
+      "completed": "2026-11-29T04:01:32+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "T0",
+      "b": "L1",
+      "games": 1024,
+      "aWins": 0,
+      "bWins": 1024,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 58153,
+      "completed": "2026-11-29T04:05:21+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "T0",
+      "b": "L2",
+      "games": 1024,
+      "aWins": 0,
+      "bWins": 1024,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 61388,
+      "completed": "2026-11-29T04:04:51+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "T0",
+      "b": "L3",
+      "games": 1024,
+      "aWins": 0,
+      "bWins": 1024,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 85430,
+      "completed": "2026-11-29T04:04:20+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "T0",
+      "b": "L4",
+      "games": 1024,
+      "aWins": 0,
+      "bWins": 1024,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 99725,
+      "completed": "2026-11-29T04:03:40+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "T0",
+      "b": "L5",
+      "games": 1024,
+      "aWins": 0,
+      "bWins": 1024,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 86026,
+      "completed": "2026-11-29T04:02:52+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "L1",
+      "b": "L2",
+      "games": 1024,
+      "aWins": 188,
+      "bWins": 836,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 95,
+          "bWins": 417,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 93,
+          "bWins": 419,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 87978,
+      "completed": "2026-11-29T04:02:40+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "L1",
+      "b": "L3",
+      "games": 1024,
+      "aWins": 24,
+      "bWins": 1000,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 14,
+          "bWins": 498,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 10,
+          "bWins": 502,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 114235,
+      "completed": "2026-11-29T04:01:46+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "L1",
+      "b": "L4",
+      "games": 1024,
+      "aWins": 3,
+      "bWins": 1021,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 1,
+          "bWins": 511,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 2,
+          "bWins": 510,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 137178,
+      "completed": "2026-11-29T04:00:49+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "L1",
+      "b": "L5",
+      "games": 1024,
+      "aWins": 0,
+      "bWins": 1024,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 180276,
+      "completed": "2026-11-29T03:59:43+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "L2",
+      "b": "L3",
+      "games": 1024,
+      "aWins": 151,
+      "bWins": 873,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 77,
+          "bWins": 435,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 74,
+          "bWins": 438,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 142675,
+      "completed": "2026-11-29T03:58:12+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "L2",
+      "b": "L4",
+      "games": 1024,
+      "aWins": 29,
+      "bWins": 995,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 15,
+          "bWins": 497,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 14,
+          "bWins": 498,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 53597,
+      "completed": "2026-11-29T03:56:57+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "L2",
+      "b": "L5",
+      "games": 1024,
+      "aWins": 0,
+      "bWins": 1024,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 64023,
+      "completed": "2026-11-29T03:56:28+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "L3",
+      "b": "L4",
+      "games": 1024,
+      "aWins": 183,
+      "bWins": 841,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 95,
+          "bWins": 417,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 88,
+          "bWins": 424,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 50241,
+      "completed": "2026-11-29T03:55:56+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "L3",
+      "b": "L5",
+      "games": 1024,
+      "aWins": 0,
+      "bWins": 1024,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 0,
+          "bWins": 512,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 100200,
+      "completed": "2026-11-29T03:55:30+08:00",
+      "budgetExceeds": 0
+    },
+    {
+      "a": "L4",
+      "b": "L5",
+      "games": 1024,
+      "aWins": 10,
+      "bWins": 1014,
+      "draws": 0,
+      "seats": {
+        "A": {
+          "games": 512,
+          "aWins": 5,
+          "bWins": 507,
+          "draws": 0
+        },
+        "B": {
+          "games": 512,
+          "aWins": 5,
+          "bWins": 507,
+          "draws": 0
+        }
+      },
+      "remote": true,
+      "refereeExecuted": 1024,
+      "batchReportedElapsedMs": 112016,
+      "completed": "2026-11-29T03:54:38+08:00",
+      "budgetExceeds": 0
+    }
+  ]
+}

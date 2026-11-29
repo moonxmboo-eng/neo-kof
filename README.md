@@ -15,6 +15,7 @@
 | `game/serve.mjs`、`game/启动霓虹拳皇.bat` | 本地启动器（会探测本机裁判 `127.0.0.1:5187`） |
 | `game/AI脚本对战说明.md` | 赛方规则与脚本接口说明 |
 | `game/bots/sample-bot.js` | 赛方示例脚本 |
+| `tournament/` | 两轮比赛的赛事记录（赛果、原始批次、回放、录像），详见 [`tournament/README.md`](tournament/README.md) |
 
 ## 跑起来
 
@@ -33,6 +34,14 @@ node arena-cli.mjs --p1 bots/sample-bot.js --p2 L5 --matches 1024 \
 ```
 
 图形界面：在已配置本机裁判的 Windows 上双击 `启动霓虹拳皇.bat`，或 `node serve.mjs` 后用浏览器打开 `http://127.0.0.1:5187/`。
+
+## 赛事记录
+
+`tournament/` 里是两轮比赛的完整记录：全员封版循环赛（14 名选手全循环、91 个对阵、990 个原始批次）与第二轮交卷评测
+（逐局评分、可回放数据、4 段录像）。14 名选手的最终名次与目录说明见 [`tournament/README.md`](tournament/README.md)。
+
+**这些记录里不含任何参赛者的 bot 源码**：仓库中 `decide(obs, mem)` 形式的代码仅来自玩家包自带的三个官方示例脚本
+（嵌在观战页里），不是选手代码。
 
 ## 脚本接口
 

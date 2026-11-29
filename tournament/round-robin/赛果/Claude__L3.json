@@ -1,0 +1,1 @@
+{"a":"Claude","b":"L3","games":1024,"aWins":920,"bWins":104,"draws":0,"seats":{"A":{"games":512,"aWins":463,"bWins":49,"draws":0},"B":{"games":512,"aWins":457,"bWins":55,"draws":0}},"remote":true,"refereeExecuted":1024,"rawBatches":["Claude__L3__A.json","Claude__L3__B.json"],"batchReportedElapsedMs":148120,"completed":"2026-11-29T03:58:20+08:00","budgetExceeds":0}

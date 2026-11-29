@@ -1,0 +1,753 @@
+{
+  "release": "42d1aead01ab74c43b7617cae657801910ed848b1185e49cd73148969a593dfc",
+  "practiceRevision": "parallel-bulk-20261128",
+  "entries": [
+    {
+      "id": "ds",
+      "file": "ds2-bot.js",
+      "sha": "6d36fe5875382b53c638832bf6daaa9db539aaf1d4f006122b8b68667f15fcdd"
+    },
+    {
+      "id": "gemini",
+      "file": "gemini2-bot.js",
+      "sha": "4088ab0e4b0a507f3a4b05e5d1bf80b3f371dfa0e4d6fd37f97e47cbaa67f3a1"
+    },
+    {
+      "id": "qoder",
+      "file": "qoder2-bot.js",
+      "sha": "4d4ef168e20af2da9b6131c17149e136428b975916316e545216f23f51e7fe98"
+    }
+  ],
+  "levels": [
+    "L5",
+    "L4",
+    "L3",
+    "L2",
+    "L1",
+    "T0"
+  ],
+  "rules": {
+    "roundsToWin": 1,
+    "roundFrames": 5940,
+    "scriptDelay": 4,
+    "budget": 20000,
+    "seedsPerPair": 32,
+    "matches": 1024
+  },
+  "results": [
+    {
+      "id": "ds-L5",
+      "a": "ds",
+      "b": "L5",
+      "totals": {
+        "A": 192,
+        "B": 704,
+        "draw": 128
+      },
+      "stats": [
+        {
+          "hits": 15456,
+          "justGuards": 4768,
+          "throws": 448,
+          "damage": 1276128,
+          "maxCombo": 4
+        },
+        {
+          "hits": 14912,
+          "justGuards": 1536,
+          "throws": 4128,
+          "damage": 2024544,
+          "maxCombo": 3
+        }
+      ],
+      "replay": {
+        "index": 17,
+        "result": "B",
+        "frames": 1896,
+        "a": "rin",
+        "b": "kaze",
+        "swapped": false
+      }
+    },
+    {
+      "id": "ds-L4",
+      "a": "ds",
+      "b": "L4",
+      "totals": {
+        "A": 656,
+        "B": 368,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 32588,
+          "justGuards": 3894,
+          "throws": 695,
+          "damage": 2787583,
+          "maxCombo": 4
+        },
+        {
+          "hits": 12846,
+          "justGuards": 674,
+          "throws": 2346,
+          "damage": 2004107,
+          "maxCombo": 7
+        }
+      ],
+      "replay": {
+        "index": 807,
+        "result": "A",
+        "frames": 1798,
+        "a": "kaze",
+        "b": "zero",
+        "swapped": false
+      }
+    },
+    {
+      "id": "ds-L3",
+      "a": "ds",
+      "b": "L3",
+      "totals": {
+        "A": 842,
+        "B": 182,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 34782,
+          "justGuards": 2722,
+          "throws": 745,
+          "damage": 2891846,
+          "maxCombo": 5
+        },
+        {
+          "hits": 10375,
+          "justGuards": 361,
+          "throws": 2175,
+          "damage": 1452861,
+          "maxCombo": 10
+        }
+      ],
+      "replay": {
+        "index": 121,
+        "result": "A",
+        "frames": 1800,
+        "a": "zero",
+        "b": "kaze",
+        "swapped": false
+      }
+    },
+    {
+      "id": "ds-L2",
+      "a": "ds",
+      "b": "L2",
+      "totals": {
+        "A": 944,
+        "B": 80,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 37822,
+          "justGuards": 2757,
+          "throws": 694,
+          "damage": 3064850,
+          "maxCombo": 4
+        },
+        {
+          "hits": 9739,
+          "justGuards": 204,
+          "throws": 2279,
+          "damage": 1135834,
+          "maxCombo": 5
+        }
+      ],
+      "replay": {
+        "index": 1006,
+        "result": "A",
+        "frames": 1800,
+        "a": "titan",
+        "b": "rin",
+        "swapped": true
+      }
+    },
+    {
+      "id": "ds-L1",
+      "a": "ds",
+      "b": "L1",
+      "totals": {
+        "A": 1015,
+        "B": 9,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 39825,
+          "justGuards": 1612,
+          "throws": 820,
+          "damage": 3124428,
+          "maxCombo": 4
+        },
+        {
+          "hits": 5117,
+          "justGuards": 29,
+          "throws": 2322,
+          "damage": 733731,
+          "maxCombo": 3
+        }
+      ],
+      "replay": {
+        "index": 841,
+        "result": "A",
+        "frames": 1803,
+        "a": "titan",
+        "b": "kaze",
+        "swapped": false
+      }
+    },
+    {
+      "id": "ds-T0",
+      "a": "ds",
+      "b": "T0",
+      "totals": {
+        "A": 1024,
+        "B": 0,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 42496,
+          "justGuards": 0,
+          "throws": 256,
+          "damage": 3120192,
+          "maxCombo": 4
+        },
+        {
+          "hits": 0,
+          "justGuards": 0,
+          "throws": 0,
+          "damage": 0,
+          "maxCombo": 0
+        }
+      ],
+      "replay": {
+        "index": 3,
+        "result": "A",
+        "frames": 1278,
+        "a": "kaze",
+        "b": "titan",
+        "swapped": false
+      }
+    },
+    {
+      "id": "gemini-L5",
+      "a": "gemini",
+      "b": "L5",
+      "totals": {
+        "A": 96,
+        "B": 928,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 10560,
+          "justGuards": 1696,
+          "throws": 736,
+          "damage": 1098848,
+          "maxCombo": 6
+        },
+        {
+          "hits": 28480,
+          "justGuards": 9920,
+          "throws": 1728,
+          "damage": 2933472,
+          "maxCombo": 3
+        }
+      ],
+      "replay": {
+        "index": 13,
+        "result": "B",
+        "frames": 1810,
+        "a": "titan",
+        "b": "rin",
+        "swapped": false
+      }
+    },
+    {
+      "id": "gemini-L4",
+      "a": "gemini",
+      "b": "L4",
+      "totals": {
+        "A": 906,
+        "B": 118,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 24365,
+          "justGuards": 1979,
+          "throws": 4348,
+          "damage": 2993865,
+          "maxCombo": 7
+        },
+        {
+          "hits": 13099,
+          "justGuards": 1447,
+          "throws": 818,
+          "damage": 1731118,
+          "maxCombo": 6
+        }
+      ],
+      "replay": {
+        "index": 282,
+        "result": "A",
+        "frames": 1801,
+        "a": "zero",
+        "b": "kaze",
+        "swapped": true
+      }
+    },
+    {
+      "id": "gemini-L3",
+      "a": "gemini",
+      "b": "L3",
+      "totals": {
+        "A": 1017,
+        "B": 7,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 25649,
+          "justGuards": 1228,
+          "throws": 4751,
+          "damage": 3092203,
+          "maxCombo": 8
+        },
+        {
+          "hits": 10359,
+          "justGuards": 1621,
+          "throws": 442,
+          "damage": 1146957,
+          "maxCombo": 7
+        }
+      ],
+      "replay": {
+        "index": 785,
+        "result": "A",
+        "frames": 1800,
+        "a": "rin",
+        "b": "kaze",
+        "swapped": false
+      }
+    },
+    {
+      "id": "gemini-L2",
+      "a": "gemini",
+      "b": "L2",
+      "totals": {
+        "A": 1024,
+        "B": 0,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 28106,
+          "justGuards": 998,
+          "throws": 4321,
+          "damage": 3100271,
+          "maxCombo": 8
+        },
+        {
+          "hits": 6982,
+          "justGuards": 674,
+          "throws": 473,
+          "damage": 647039,
+          "maxCombo": 4
+        }
+      ],
+      "replay": {
+        "index": 233,
+        "result": "A",
+        "frames": 1800,
+        "a": "titan",
+        "b": "kaze",
+        "swapped": false
+      }
+    },
+    {
+      "id": "gemini-L1",
+      "a": "gemini",
+      "b": "L1",
+      "totals": {
+        "A": 1023,
+        "B": 1,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 32174,
+          "justGuards": 281,
+          "throws": 2702,
+          "damage": 3148927,
+          "maxCombo": 8
+        },
+        {
+          "hits": 5030,
+          "justGuards": 21,
+          "throws": 970,
+          "damage": 541667,
+          "maxCombo": 3
+        }
+      ],
+      "replay": {
+        "index": 431,
+        "result": "A",
+        "frames": 1801,
+        "a": "titan",
+        "b": "zero",
+        "swapped": false
+      }
+    },
+    {
+      "id": "gemini-T0",
+      "a": "gemini",
+      "b": "T0",
+      "totals": {
+        "A": 1024,
+        "B": 0,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 30848,
+          "justGuards": 0,
+          "throws": 6144,
+          "damage": 3148000,
+          "maxCombo": 8
+        },
+        {
+          "hits": 0,
+          "justGuards": 0,
+          "throws": 0,
+          "damage": 0,
+          "maxCombo": 0
+        }
+      ],
+      "replay": {
+        "index": 19,
+        "result": "A",
+        "frames": 1754,
+        "a": "rin",
+        "b": "titan",
+        "swapped": false
+      }
+    },
+    {
+      "id": "qoder-L5",
+      "a": "qoder",
+      "b": "L5",
+      "totals": {
+        "A": 96,
+        "B": 928,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 10304,
+          "justGuards": 256,
+          "throws": 1088,
+          "damage": 1192128,
+          "maxCombo": 4
+        },
+        {
+          "hits": 26400,
+          "justGuards": 2112,
+          "throws": 3136,
+          "damage": 2772960,
+          "maxCombo": 3
+        }
+      ],
+      "replay": {
+        "index": 3,
+        "result": "B",
+        "frames": 1755,
+        "a": "kaze",
+        "b": "titan",
+        "swapped": false
+      }
+    },
+    {
+      "id": "qoder-L4",
+      "a": "qoder",
+      "b": "L4",
+      "totals": {
+        "A": 621,
+        "B": 403,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 21454,
+          "justGuards": 1192,
+          "throws": 3179,
+          "damage": 2668785,
+          "maxCombo": 5
+        },
+        {
+          "hits": 20128,
+          "justGuards": 2165,
+          "throws": 1083,
+          "damage": 2356308,
+          "maxCombo": 6
+        }
+      ],
+      "replay": {
+        "index": 525,
+        "result": "A",
+        "frames": 1798,
+        "a": "titan",
+        "b": "rin",
+        "swapped": false
+      }
+    },
+    {
+      "id": "qoder-L3",
+      "a": "qoder",
+      "b": "L3",
+      "totals": {
+        "A": 978,
+        "B": 46,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 27955,
+          "justGuards": 485,
+          "throws": 2622,
+          "damage": 3029393,
+          "maxCombo": 6
+        },
+        {
+          "hits": 13414,
+          "justGuards": 2049,
+          "throws": 532,
+          "damage": 1368167,
+          "maxCombo": 9
+        }
+      ],
+      "replay": {
+        "index": 560,
+        "result": "A",
+        "frames": 1799,
+        "a": "titan",
+        "b": "zero",
+        "swapped": true
+      }
+    },
+    {
+      "id": "qoder-L2",
+      "a": "qoder",
+      "b": "L2",
+      "totals": {
+        "A": 1020,
+        "B": 4,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 28088,
+          "justGuards": 142,
+          "throws": 4009,
+          "damage": 3071116,
+          "maxCombo": 6
+        },
+        {
+          "hits": 11651,
+          "justGuards": 1641,
+          "throws": 814,
+          "damage": 989572,
+          "maxCombo": 4
+        }
+      ],
+      "replay": {
+        "index": 615,
+        "result": "A",
+        "frames": 1800,
+        "a": "kaze",
+        "b": "zero",
+        "swapped": false
+      }
+    },
+    {
+      "id": "qoder-L1",
+      "a": "qoder",
+      "b": "L1",
+      "totals": {
+        "A": 1024,
+        "B": 0,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 30097,
+          "justGuards": 0,
+          "throws": 3199,
+          "damage": 3128926,
+          "maxCombo": 6
+        },
+        {
+          "hits": 6820,
+          "justGuards": 279,
+          "throws": 1734,
+          "damage": 775872,
+          "maxCombo": 3
+        }
+      ],
+      "replay": {
+        "index": 471,
+        "result": "A",
+        "frames": 1803,
+        "a": "rin",
+        "b": "zero",
+        "swapped": false
+      }
+    },
+    {
+      "id": "qoder-T0",
+      "a": "qoder",
+      "b": "T0",
+      "totals": {
+        "A": 1024,
+        "B": 0,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 42880,
+          "justGuards": 0,
+          "throws": 3520,
+          "damage": 3138112,
+          "maxCombo": 4
+        },
+        {
+          "hits": 0,
+          "justGuards": 0,
+          "throws": 0,
+          "damage": 0,
+          "maxCombo": 0
+        }
+      ],
+      "replay": {
+        "index": 3,
+        "result": "A",
+        "frames": 1705,
+        "a": "kaze",
+        "b": "titan",
+        "swapped": false
+      }
+    },
+    {
+      "id": "ds-gemini",
+      "a": "ds",
+      "b": "gemini",
+      "totals": {
+        "A": 448,
+        "B": 576,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 27456,
+          "justGuards": 5792,
+          "throws": 416,
+          "damage": 2346048,
+          "maxCombo": 4
+        },
+        {
+          "hits": 17728,
+          "justGuards": 1984,
+          "throws": 5536,
+          "damage": 2596640,
+          "maxCombo": 6
+        }
+      ],
+      "replay": {
+        "index": 27,
+        "result": "B",
+        "frames": 2236,
+        "a": "zero",
+        "b": "titan",
+        "swapped": false
+      }
+    },
+    {
+      "id": "ds-qoder",
+      "a": "ds",
+      "b": "qoder",
+      "totals": {
+        "A": 576,
+        "B": 448,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 28800,
+          "justGuards": 6176,
+          "throws": 448,
+          "damage": 2380512,
+          "maxCombo": 4
+        },
+        {
+          "hits": 15328,
+          "justGuards": 0,
+          "throws": 4256,
+          "damage": 1993792,
+          "maxCombo": 5
+        }
+      ],
+      "replay": {
+        "index": 5,
+        "result": "A",
+        "frames": 1801,
+        "a": "kaze",
+        "b": "rin",
+        "swapped": false
+      }
+    },
+    {
+      "id": "gemini-qoder",
+      "a": "gemini",
+      "b": "qoder",
+      "totals": {
+        "A": 928,
+        "B": 96,
+        "draw": 0
+      },
+      "stats": [
+        {
+          "hits": 26752,
+          "justGuards": 768,
+          "throws": 3200,
+          "damage": 2928800,
+          "maxCombo": 6
+        },
+        {
+          "hits": 8448,
+          "justGuards": 480,
+          "throws": 928,
+          "damage": 1190816,
+          "maxCombo": 4
+        }
+      ],
+      "replay": {
+        "index": 13,
+        "result": "A",
+        "frames": 1834,
+        "a": "titan",
+        "b": "rin",
+        "swapped": false
+      }
+    }
+  ]
+}

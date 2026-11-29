@@ -1,0 +1,1 @@
+{"a":"L2","b":"L4","games":1024,"aWins":29,"bWins":995,"draws":0,"seats":{"A":{"games":512,"aWins":15,"bWins":497,"draws":0},"B":{"games":512,"aWins":14,"bWins":498,"draws":0}},"remote":true,"refereeExecuted":1024,"rawBatches":["L2__L4__A.json","L2__L4__B.json"],"batchReportedElapsedMs":53597,"completed":"2026-11-29T03:56:57+08:00","budgetExceeds":0}
