@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/portraits/kaze_avatar.webp" type="image/webp" />
+    <title>霓虹拳皇 // NEON KOF: WING</title>
+    <script type="module" crossorigin src="/assets/index-DRXbGWva.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-wub3PM-e.css">
+  </head>
+  <body>
+    <div id="app" class="viewport-shell in-menu">
+      <div class="arena-stage">
+        <canvas id="game-canvas" width="1280" height="720"></canvas>
+
+        <!-- Minimal floating HUD during combat -->
+        <div class="hud-overlay" id="hud-root"></div>
+
+        <!-- Compact floating controls during combat (never blocks arena) -->
+        <div class="battle-float-bar" id="battle-float-bar" hidden>
+          <button type="button" id="btn-drawer-toggle" class="float-pill" hidden>🛠 面板</button>
+          <button type="button" id="btn-pause" class="float-pill">⏸ 暂停 (Esc)</button>
+        </div>
+
+        <!-- Optional minimal key hint footer (toggleable in Settings) -->
+        <div class="key-hint-pill" id="key-hint-pill" hidden>
+          <span><strong>1P</strong> WASD · J轻 K重 前+K特 J+K投 L闪 · U/下+U必杀1 I必杀2 · O超杀 下+O MAX超杀 · H爆气</span>
+          <span><strong>Esc</strong> 暂停/设置</span>
+        </div>
+
+        <!-- Overlays -->
+        <div class="match-overlay" id="match-overlay" hidden></div>
+        <div class="match-overlay" id="pause-overlay" hidden></div>
+        <div class="title-overlay" id="title-overlay"></div>
+
+        <!-- Collapsible floating side drawer ONLY for Training Lab & Script Arena -->
+        <aside class="side-drawer" id="side-drawer" hidden>
+          <div class="drawer-top">
+            <span id="drawer-title">控制台</span>
+            <button type="button" id="btn-drawer-close" class="mini-icon-btn" aria-label="收起面板">✕</button>
+          </div>
+          <div id="training-panel" class="drawer-section" hidden></div>
+          <div id="script-panel" class="drawer-section" hidden></div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Settings Modal -->
+    <dialog id="settings-dialog" closedby="any" aria-labelledby="settings-title">
+      <div class="dialog-inner">
+        <div class="dialog-header">
+          <h1 id="settings-title">⚙ 游戏设置 // SETTINGS</h1>
+          <form method="dialog">
+            <button type="submit" class="action-btn" autofocus>完成 (Esc)</button>
+          </form>
+        </div>
+        <div class="settings-form">
+          <div class="setting-row">
+            <label for="set-bgm-vol">背景音乐音量 (BGM)</label>
+            <div class="setting-val">
+              <input id="set-bgm-mute" type="checkbox" checked aria-label="开启BGM" />
+              <input id="set-bgm-vol" type="range" min="0" max="100" value="30" />
+              <span id="set-bgm-vol-label">30%</span>
+            </div>
+          </div>
+          <div class="setting-row">
+            <label for="set-sfx-vol">打击音效音量 (SFX)</label>
+            <div class="setting-val">
+              <input id="set-sfx-mute" type="checkbox" checked aria-label="开启音效" />
+              <input id="set-sfx-vol" type="range" min="0" max="100" value="72" />
+              <span id="set-sfx-vol-label">72%</span>
+            </div>
+          </div>
+          <div class="setting-row">
+            <label for="set-round-time">单回合比赛时间</label>
+            <select id="set-round-time">
+              <option value="60">60 秒（快节奏激斗）</option>
+              <option value="99" selected>99 秒（经典街机 · 默认）</option>
+              <option value="180">180 秒（3 分钟深度博弈）</option>
+              <option value="300">300 秒（5 分钟耐力大战）</option>
+            </select>
+          </div>
+          <div class="setting-row">
+            <label for="set-rounds">默认赛制</label>
+            <select id="set-rounds">
+              <option value="1">BO1（一局定胜负）</option>
+              <option value="2" selected>BO3（三局两胜 · 默认）</option>
+              <option value="3">BO5（五局三胜）</option>
+            </select>
+          </div>
+          <div class="setting-row">
+            <label for="set-reflections">潮湿地面人物倒影（关闭可提帧）</label>
+            <input id="set-reflections" type="checkbox" checked />
+          </div>
+          <div class="setting-row">
+            <label for="set-keyhints">战斗底部显示按键提示条</label>
+            <input id="set-keyhints" type="checkbox" checked />
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Guide, Roster Gallery & Move List Modal -->
+    <dialog id="guide-dialog" closedby="any" aria-labelledby="guide-title">
+      <div class="dialog-inner">
+        <div class="dialog-header">
+          <h1 id="guide-title">📖 游戏说明与角色图鉴</h1>
+          <form method="dialog">
+            <button type="submit" class="action-btn" autofocus>关闭 (Esc)</button>
+          </form>
+        </div>
+        <div class="guide-tabs" role="tablist">
+          <button type="button" class="guide-tab active" data-gtab="roster">角色图鉴</button>
+          <button type="button" class="guide-tab" data-gtab="controls">操作与机制</button>
+          <button type="button" class="guide-tab" data-gtab="moves">招式帧数表</button>
+        </div>
+        <div class="dialog-body" id="guide-body"></div>
+      </div>
+    </dialog>
+
+  </body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "neon-kof-fairplay",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  }
+}
